@@ -1,48 +1,79 @@
-# React Native + Expo Router — Exam Project
+# N322 Homework 4:
 
-This exam project requires you to build a small React Native application using **Expo** and **Expo Router**. Your app must use a tab layout and include a separate detail screen inside the `app` directory. Follow all requirements carefully for full credit.
+## Purpose 
+- This week you’ll build a Student Hub App with multiple screens: Home, Resources, and Profile. You’ll practice using React Navigation’s Tab Navigator and Stack Navigator.
 
----
+## Learning Outcomes 
+- Set up React Navigation in an Expo app.
+- Implement bottom tab navigation.
+- Add a stack screen for details.
+- Pass props between screens.
 
 ## Instructions
+1. Create a new Expo project: Named Student-hub
+2. Install React Navigation dependencies:
 
-1. **Clone the repo**
+- npm install @react-navigation/native
+- npm install react-native-screens react-native-safe-area-context
+- npm install @react-navigation/native-stack
+- npm install @react-navigation/bottom-tabs
+- expo install react-native-gesture-handler react-native-reanimated
 
-   ```bash
-   git clone https://github.com/TShelton41/student-exam.git
-   cd student-exam
-   ```
+3. Create a bottom tab navigator with three tabs:
 
-2. **Install all dependencies**
+- Home
+- Resources
+- Profile
 
-   ```bash
-   npm install
-   ```
+4. In Home screen, add a button to navigate to a Details screen (stack navigation).
+5. Pass some data (e.g., resource name) from Resources → Details screen.
+6. Your README file must fully describe what the app does, how to install everything I need, and how to run it on my phone. 
+7. Upload this to Github as a public repo. 
+8. Submit your GitHub repo link and at least one screenshot of the app running in Expo Go.(This link must work or you will receive a 0)
 
-3. **Project Requirements**
 
-   - Tabs group named **`(tabs)`** with exactly **three tabs**:
+## Installs
+- Install Nodejs: https://nodejs.org/Links to an external site.
+- Expo: https://expo.dev/homeLinks to an external site.
+- Expo Icons: https://icons.expo.fyi/IndexLinks to an external site.
+- Install: https://expo.dev/goLinks to an external site.
 
-     - Home
-     - Details
-     - Profile
+## How to Create and Run a React Native Expo App
+- Here are the standard steps to create, run, and manage a new React Native project using Expo. 
 
-   - A **detail screen** (outside the tabs group) located directly under the `app` directory
+## Prerequisites
+- Before you begin, make sure you have the following installed:
+- Node.js (LTS version): Download from nodejs.orgLinks to an external site..
+- Expo Go App: Install the "Expo Go" app on your iOS or Android phone from the App Store or Google Play Store.
 
-     > Example: `app/detail.tsx`
+1. Create the Project
+- Open your terminal or command prompt.
+- Navigate to the directory where you want to create your project folder.
+- Run the following command to create a new Expo app. Replace test-app with your desired project name.
+- npx create-expo-app test-app
 
-   - **Images displayed on a screen**
+2. Run the Application
+- Navigate into your newly created project directory:
+- cd test-app
+- *Note: if you open up VSC and open the terminal, you do not need to navigate to the directory like the code above suggests.
+- Start the development server. This will compile your app and display a QR code in the terminal.
+- npx expo start
+- Open the app on your device or a simulator:
+- On Your Phone (Easiest Method):
+- Open the Expo Go app on your phone.
+- Scan the QR code shown in your terminal.
+- On a Desktop Simulator:
+- To run on an Android Emulator, press a in the terminal.
+- To run on an iOS Simulator, press i in the terminal (requires a Mac with Xcode).
 
-     - Must include **at least one local asset image**
-     - There is one provided for you in the assets folder.
-     - Remote image optional
-
-   - Navigate from **Home → Detail** using Expo Router
-
-     > You may use a Button to trigger navigation
-
-   - Must run on **both your device and in the browser**
-
-4. **Important**
-
-   - I will be grading this **in class**
+3. Start Developing
+- Open the project folder in your favorite code editor (like Visual Studio Code)
+- Find the main entry point of your app, which is usually app/index.tsx (for the default template).
+- Make changes to the code and save the file. The app will automatically reload on your device/simulator with the new changes (this is called Fast Refresh).
+- Important Commands for Managing Your App
+- To add a new library: Always use expo install to ensure you get a compatible version.
+- npx expo install react-native-maps
+- To upgrade your app's SDK version: Never use npm install expo@latest. The only safe way to upgrade is:
+- npx expo upgrade
+- To start the server and clear the cache (for troubleshooting):
+- npx expo start --clear
